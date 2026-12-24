@@ -1,0 +1,12 @@
+run_id,check_name,table_name,records_checked,failed_count,status,sample_issues,explanation,validated_at_utc
+f8f6d94a-71f6-41fd-9651-458aea628ee1,no_duplicate_order_ids,sales,35,0,PASS,,All order_id values in sales are unique and non-blank.,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,valid_customer_references,sales,35,0,PASS,,All sales customer_id references exist in customers.,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,valid_product_references,sales,35,0,PASS,,All sales product_id references exist in products.,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,active_product_references,sales,35,0,PASS,,All sales reference active products (active_flag='Y').,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,valid_store_references,sales,35,0,PASS,,All sales store_id references exist in stores.,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,positive_quantity,sales,35,0,PASS,,All quantities are positive.,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,positive_unit_price,sales,35,0,PASS,,All unit_price values are positive.,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,non_negative_discount,sales,35,0,PASS,,All discount values are non-negative.,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,non_negative_net_sales,sales,35,0,PASS,,All net_sales values are non-negative.,2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,gross_amount_calculation,sales,35,0,PASS,,"All rows satisfy gross_amount = round(quantity * unit_price, 2).",2026-12-24T06:08:15.021131+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,net_sales_calculation,sales,35,0,PASS,,"All rows satisfy net_sales = round(gross_amount - discount, 2).",2026-12-24T06:08:15.021131+00:00
