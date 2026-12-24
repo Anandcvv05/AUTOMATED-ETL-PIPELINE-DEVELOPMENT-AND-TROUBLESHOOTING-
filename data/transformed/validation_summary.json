@@ -1,0 +1,46 @@
+{
+  "run_id": "VAL_20261224_040820_444263",
+  "pipeline_name": "NovaMart_ETL_Pipeline",
+  "batch_name": "batch_2026_12_24",
+  "stage": "validate_and_transform",
+  "status": "SUCCESS",
+  "max_rejection_rate_pct": 35.0,
+  "threshold_exceeded": false,
+  "total_source_rows": 50,
+  "valid_row_count": 35,
+  "rejected_row_count": 15,
+  "rejection_rate_pct": 30.0,
+  "rejection_reason_breakdown": {
+    "DISCOUNT_EXCEEDS_GROSS_AMOUNT": 1,
+    "DUPLICATE_ORDER_ID_CONFLICT": 1,
+    "DUPLICATE_ORDER_ID_EXACT": 1,
+    "FRACTIONAL_QUANTITY": 1,
+    "INACTIVE_PRODUCT": 1,
+    "INVALID_CUSTOMER_REF": 1,
+    "INVALID_ORDER_DATE": 1,
+    "INVALID_PRODUCT_REF": 1,
+    "INVALID_QUANTITY": 1,
+    "INVALID_STORE_REF": 1,
+    "INVALID_UNIT_PRICE": 1,
+    "MISSING_ORDER_DATE": 1,
+    "MISSING_ORDER_ID": 1,
+    "NEGATIVE_DISCOUNT": 1,
+    "NON_NUMERIC_QUANTITY": 1
+  },
+  "validated_at_utc": "2026-12-24T04:08:20.945378+00:00",
+  "total_gross_amount": 66334.0,
+  "total_discount": 3653.0,
+  "total_net_sales": 62681.0,
+  "master_row_counts": {
+    "customers": 40,
+    "products": 35,
+    "stores": 32
+  },
+  "outputs": {
+    "valid_sales_csv": "valid_sales.csv",
+    "rejected_records_csv": "rejected_records.csv",
+    "customers_clean_csv": "data/transformed/customers_clean.csv",
+    "products_clean_csv": "data/transformed/products_clean.csv",
+    "stores_clean_csv": "data/transformed/stores_clean.csv"
+  }
+}
