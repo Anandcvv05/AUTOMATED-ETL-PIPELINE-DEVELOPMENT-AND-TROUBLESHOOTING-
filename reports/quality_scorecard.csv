@@ -1,2 +1,2 @@
 run_id,batch_name,total_rows,valid_rows,rejected_rows,duplicate_rows,missing_mandatory_values,invalid_references,inactive_product_refs,valid_percentage,rejected_percentage,generated_at_utc
-f8f6d94a-71f6-41fd-9651-458aea628ee1,,50,35,15,2,2,3,1,70.0,30.0,2026-12-24T06:08:15.875145+00:00
+f8f6d94a-71f6-41fd-9651-458aea628ee1,,50,35,15,2,2,3,1,70.0,30.0,2026-12-24T06:22:28.926026+00:00
