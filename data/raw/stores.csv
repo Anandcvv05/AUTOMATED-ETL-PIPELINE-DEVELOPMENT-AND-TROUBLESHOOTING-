@@ -1,0 +1,33 @@
+store_id,store_name,city,region
+STR001,NovaMart Website,Online,National
+STR002,NovaMart Mobile App,Online,National
+STR003,NovaMart Mumbai Flagship,Mumbai,West
+STR004,NovaMart Andheri Hub,Mumbai,West
+STR005,NovaMart Pune Central,Pune,West
+STR006,NovaMart Ahmedabad Square,Ahmedabad,West
+STR007,NovaMart Surat Plaza,Surat,West
+STR008,NovaMart Nagpur Express,Nagpur,West
+STR009,NovaMart Delhi Connaught,Delhi,North
+STR010,NovaMart Saket Mall,Delhi,North
+STR011,NovaMart Noida Sector 18,Noida,North
+STR012,NovaMart Gurugram Cyber,Gurugram,North
+STR013,NovaMart Jaipur Pink City,Jaipur,North
+STR014,NovaMart Chandigarh Elante,Chandigarh,North
+STR015,NovaMart Lucknow Hazratganj,Lucknow,North
+STR016,NovaMart Ludhiana Mall,Ludhiana,North
+STR017,NovaMart Bengaluru Indiranagar,Bengaluru,South
+STR018,NovaMart Bengaluru Koramangala,Bengaluru,South
+STR019,NovaMart Mysuru Heritage,Mysuru,South
+STR020,NovaMart Chennai T Nagar,Chennai,South
+STR021,NovaMart Coimbatore Brookefields,Coimbatore,South
+STR022,NovaMart Hyderabad Banjara,Hyderabad,South
+STR023,NovaMart Hyderabad Hitech,Hyderabad,South
+STR024,NovaMart Kochi Lulu,Kochi,South
+STR025,NovaMart Kolkata Park Street,Kolkata,East
+STR026,NovaMart Kolkata Salt Lake,Kolkata,East
+STR027,NovaMart Patna Fraser Road,Patna,East
+STR028,NovaMart Bhubaneswar Janpath,Bhubaneswar,East
+STR029,NovaMart Ranchi Main,Ranchi,East
+STR030,NovaMart Guwahati GS Road,Guwahati,East
+STR031,NovaMart Bhopal DB City,Bhopal,Central
+STR032,NovaMart Indore Vijay Nagar,Indore,Central

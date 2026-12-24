@@ -1,0 +1,136 @@
+{
+  "run_id": "EXT_20261224_035843_2DA091",
+  "pipeline_name": "NovaMart_ETL_Pipeline",
+  "batch_name": "batch_2026_12_24",
+  "stage": "extract_and_profile",
+  "start_time_utc": "2026-12-24T03:58:43.696835+00:00",
+  "end_time_utc": "2026-12-24T03:58:43.794749+00:00",
+  "duration_seconds": 0.0979,
+  "status": "SUCCESS",
+  "source_dir": "data/raw",
+  "extracted_dir": "data/extracted",
+  "profiling_report": "profiling_report.csv",
+  "datasets": {
+    "sales_orders": {
+      "dataset_name": "sales_orders",
+      "source_file": "data/raw/sales_orders.csv",
+      "row_count": 50,
+      "column_count": 8,
+      "columns": [
+        "order_id",
+        "order_date",
+        "customer_id",
+        "product_id",
+        "quantity",
+        "unit_price",
+        "discount",
+        "store_id"
+      ],
+      "dtypes": {
+        "order_id": "object",
+        "order_date": "object",
+        "customer_id": "object",
+        "product_id": "object",
+        "quantity": "object",
+        "unit_price": "float64",
+        "discount": "float64",
+        "store_id": "object"
+      },
+      "total_null_cells": 2,
+      "duplicate_row_count": 1,
+      "primary_key": "order_id",
+      "primary_key_null_count": 1,
+      "primary_key_duplicate_count": 2,
+      "schema_status": "OK",
+      "missing_required_columns": [],
+      "extra_columns": [],
+      "extracted_file": "data/extracted/sales_orders_extracted.csv"
+    },
+    "customers": {
+      "dataset_name": "customers",
+      "source_file": "data/raw/customers.csv",
+      "row_count": 40,
+      "column_count": 5,
+      "columns": [
+        "customer_id",
+        "customer_name",
+        "email",
+        "city",
+        "registration_date"
+      ],
+      "dtypes": {
+        "customer_id": "object",
+        "customer_name": "object",
+        "email": "object",
+        "city": "object",
+        "registration_date": "object"
+      },
+      "total_null_cells": 1,
+      "duplicate_row_count": 0,
+      "primary_key": "customer_id",
+      "primary_key_null_count": 0,
+      "primary_key_duplicate_count": 0,
+      "schema_status": "OK",
+      "missing_required_columns": [],
+      "extra_columns": [],
+      "extracted_file": "data/extracted/customers_extracted.csv"
+    },
+    "products": {
+      "dataset_name": "products",
+      "source_file": "data/raw/products.csv",
+      "row_count": 35,
+      "column_count": 5,
+      "columns": [
+        "product_id",
+        "product_name",
+        "category",
+        "standard_price",
+        "active_flag"
+      ],
+      "dtypes": {
+        "product_id": "object",
+        "product_name": "object",
+        "category": "object",
+        "standard_price": "float64",
+        "active_flag": "object"
+      },
+      "total_null_cells": 0,
+      "duplicate_row_count": 0,
+      "primary_key": "product_id",
+      "primary_key_null_count": 0,
+      "primary_key_duplicate_count": 0,
+      "schema_status": "OK",
+      "missing_required_columns": [],
+      "extra_columns": [],
+      "extracted_file": "data/extracted/products_extracted.csv"
+    },
+    "stores": {
+      "dataset_name": "stores",
+      "source_file": "data/raw/stores.csv",
+      "row_count": 32,
+      "column_count": 4,
+      "columns": [
+        "store_id",
+        "store_name",
+        "city",
+        "region"
+      ],
+      "dtypes": {
+        "store_id": "object",
+        "store_name": "object",
+        "city": "object",
+        "region": "object"
+      },
+      "total_null_cells": 0,
+      "duplicate_row_count": 0,
+      "primary_key": "store_id",
+      "primary_key_null_count": 0,
+      "primary_key_duplicate_count": 0,
+      "schema_status": "OK",
+      "missing_required_columns": [],
+      "extra_columns": [],
+      "extracted_file": "data/extracted/stores_extracted.csv"
+    }
+  },
+  "errors": []
+}

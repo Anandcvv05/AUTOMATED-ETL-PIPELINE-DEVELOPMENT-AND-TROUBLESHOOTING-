@@ -1,0 +1,68 @@
+{
+  "pipeline_name": "NovaMart_ETL_Pipeline",
+  "batch_name": "batch_2026_12_24",
+  "source_dir": "data/raw",
+  "extracted_dir": "data/extracted",
+  "profiling_report_path": "profiling_report.csv",
+  "manifest_path": "data/extracted/extraction_manifest.json",
+  "sources": {
+    "sales_orders": {
+      "file": "sales_orders.csv",
+      "primary_key": "order_id",
+      "required_columns": [
+        "order_id",
+        "order_date",
+        "customer_id",
+        "product_id",
+        "quantity",
+        "unit_price",
+        "discount",
+        "store_id"
+      ]
+    },
+    "customers": {
+      "file": "customers.csv",
+      "primary_key": "customer_id",
+      "required_columns": [
+        "customer_id",
+        "customer_name",
+        "email",
+        "city",
+        "registration_date"
+      ]
+    },
+    "products": {
+      "file": "products.csv",
+      "primary_key": "product_id",
+      "required_columns": [
+        "product_id",
+        "product_name",
+        "category",
+        "standard_price",
+        "active_flag"
+      ]
+    },
+    "stores": {
+      "file": "stores.csv",
+      "primary_key": "store_id",
+      "required_columns": [
+        "store_id",
+        "store_name",
+        "city",
+        "region"
+      ]
+    }
+  },
+  "database": {
+    "host": "localhost",
+    "port": 3306,
+    "database": "NovaMart_ETL_DB",
+    "user": "<YOUR_MYSQL_USER>",
+    "password": "<YOUR_MYSQL_PASSWORD>"
+  },
+  "validation_thresholds": {
+    "max_rejection_rate_pct": 35.0,
+    "fail_on_empty_source": true,
+    "fail_on_missing_required_column": true
+  }
+}

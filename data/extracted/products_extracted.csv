@@ -1,0 +1,36 @@
+product_id,product_name,category,standard_price,active_flag
+PROD001,Wireless Mouse,Electronics,799.00,Y
+PROD002,Mechanical Keyboard,Electronics,2499.00,Y
+PROD003,USB-C Hub 6-in-1,Electronics,1599.00,Y
+PROD004,Bluetooth Earbuds,Electronics,1999.00,Y
+PROD005,Laptop Stand Aluminum,Accessories,1299.00,Y
+PROD006,Cotton Crew T-Shirt,Apparel,599.00,Y
+PROD007,Denim Slim Jeans,Apparel,1899.00,Y
+PROD008,Running Shoes,Apparel,2999.00,Y
+PROD009,Stainless Steel Water Bottle,Home & Kitchen,649.00,Y
+PROD010,Ceramic Coffee Mug,Home & Kitchen,349.00,Y
+PROD011,Non-Stick Frying Pan,Home & Kitchen,1499.00,Y
+PROD012,LED Desk Lamp,Home & Kitchen,1199.00,Y
+PROD013,Yoga Mat 6mm,Sports,899.00,Y
+PROD014,Adjustable Dumbbell 10kg,Sports,2199.00,Y
+PROD015,Backpack 25L,Accessories,1699.00,Y
+PROD016,Leather Wallet,Accessories,999.00,Y
+PROD017,Organic Green Tea 100g,Groceries,399.00,Y
+PROD018,Almond Butter 500g,Groceries,699.00,Y
+PROD019,Whole Grain Oats 1kg,Groceries,299.00,Y
+PROD020,Dark Chocolate Bar 150g,Groceries,249.00,Y
+PROD021,Smart Fitness Band,Electronics,2299.00,Y
+PROD022,Portable Power Bank 10000mAh,Electronics,1499.00,Y
+PROD023,Noise Cancelling Headphones,Electronics,4999.00,Y
+PROD024,Phone Screen Protector,Accessories,199.00,Y
+PROD025,Canvas Tote Bag,Apparel,499.00,Y
+PROD026,Winter Hoodie,Apparel,1799.00,Y
+PROD027,Electric Kettle 1.5L,Home & Kitchen,1399.00,Y
+PROD028,Food Storage Container Set,Home & Kitchen,849.00,Y
+PROD029,Badminton Racket,Sports,1299.00,Y
+PROD030,Resistance Bands Set,Sports,599.00,Y
+PROD031,Cold Brew Coffee Pack,groceries,449.00,Y
+PROD032,HDMI Cable 2m,  electronics ,399.00,Y
+PROD033,Legacy Wired Headset,Electronics,899.00,N
+PROD034,Discontinued Travel Mug,Home & Kitchen,499.00,N
+PROD035,Old Season Jacket,Apparel,2599.00,N

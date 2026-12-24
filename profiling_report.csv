@@ -1,0 +1,23 @@
+dataset_name,source_file,row_count,column_count,duplicate_row_count,column_name,data_type,non_null_count,null_count,null_percentage,unique_count,empty_string_count,whitespace_padded_count,sample_values,schema_status,notes
+sales_orders,data/raw/sales_orders.csv,50,8,1,order_id,object,49,1,2.0,47,1,0,ORD1001 | ORD1002 | ORD1003,OK,primary_key; pk_nulls=1; pk_duplicates=2; blank_cells=1
+sales_orders,data/raw/sales_orders.csv,50,8,1,order_date,object,49,1,2.0,23,1,0,2026-12-01 | 2026-12-02 | 2026-12-03,OK,blank_cells=1
+sales_orders,data/raw/sales_orders.csv,50,8,1,customer_id,object,50,0,0.0,41,0,0,CUST001 | CUST002 | CUST003,OK,
+sales_orders,data/raw/sales_orders.csv,50,8,1,product_id,object,50,0,0.0,34,0,0,PROD001 | PROD002 | PROD006,OK,
+sales_orders,data/raw/sales_orders.csv,50,8,1,quantity,object,50,0,0.0,8,0,0,2 | 1 | 3,OK,
+sales_orders,data/raw/sales_orders.csv,50,8,1,unit_price,float64,50,0,0.0,29,0,0,799.0 | 2499.0 | 599.0,OK,
+sales_orders,data/raw/sales_orders.csv,50,8,1,discount,float64,50,0,0.0,17,0,0,100.0 | 200.0 | 150.0,OK,
+sales_orders,data/raw/sales_orders.csv,50,8,1,store_id,object,50,0,0.0,30,0,0,STR001 | STR017 | STR009,OK,
+customers,data/raw/customers.csv,40,5,0,customer_id,object,40,0,0.0,40,0,0,CUST001 | CUST002 | CUST003,OK,primary_key
+customers,data/raw/customers.csv,40,5,0,customer_name,object,40,0,0.0,40,0,0,Aarav Sharma | Priya Nair | Rohan Verma,OK,
+customers,data/raw/customers.csv,40,5,0,email,object,39,1,2.5,39,1,0,aarav.sharma@example.com | priya.nair@example.com | rohan.verma@example.com,OK,blank_cells=1
+customers,data/raw/customers.csv,40,5,0,city,object,40,0,0.0,24,0,1,Mumbai | Bengaluru | Delhi,OK,whitespace_padded=1
+customers,data/raw/customers.csv,40,5,0,registration_date,object,40,0,0.0,40,0,0,2024-01-12 | 2024-01-19 | 2024-02-03,OK,
+products,data/raw/products.csv,35,5,0,product_id,object,35,0,0.0,35,0,0,PROD001 | PROD002 | PROD003,OK,primary_key
+products,data/raw/products.csv,35,5,0,product_name,object,35,0,0.0,35,0,0,Wireless Mouse | Mechanical Keyboard | USB-C Hub 6-in-1,OK,
+products,data/raw/products.csv,35,5,0,category,object,35,0,0.0,8,0,1,Electronics | Accessories | Apparel,OK,whitespace_padded=1
+products,data/raw/products.csv,35,5,0,standard_price,float64,35,0,0.0,29,0,0,799.0 | 2499.0 | 1599.0,OK,
+products,data/raw/products.csv,35,5,0,active_flag,object,35,0,0.0,2,0,0,Y | N,OK,
+stores,data/raw/stores.csv,32,4,0,store_id,object,32,0,0.0,32,0,0,STR001 | STR002 | STR003,OK,primary_key
+stores,data/raw/stores.csv,32,4,0,store_name,object,32,0,0.0,32,0,0,NovaMart Website | NovaMart Mobile App | NovaMart Mumbai Flagship,OK,
+stores,data/raw/stores.csv,32,4,0,city,object,32,0,0.0,26,0,0,Online | Mumbai | Pune,OK,
+stores,data/raw/stores.csv,32,4,0,region,object,32,0,0.0,6,0,0,National | West | North,OK,
