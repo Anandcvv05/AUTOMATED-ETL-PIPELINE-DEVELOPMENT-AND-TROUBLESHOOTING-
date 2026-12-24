@@ -137,3 +137,169 @@ Every sales record is evaluated against all rules, and **all** failing reasons a
 
 - [HANDOVER_MEMBER_2.md](HANDOVER_MEMBER_2.md) — Member 1 → Member 2 handover notes
 - [HANDOVER_MEMBER_3.md](HANDOVER_MEMBER_3.md) — Member 2 → Member 3 handover notes (MySQL table mappings, load order, and consumption options)
+
+## Member 3 – MySQL Data Loading & ETL Engineer
+
+### 1. Objective
+
+Develop a reliable MySQL data loading system for the NovaMart automated ETL pipeline, ensuring data integrity, duplicate prevention, rejected-record storage, execution logging and safe pipeline reruns.
+
+### 2. Responsibilities
+
+- Create the `NovaMart_ETL_DB` database.
+- Design and create required MySQL tables.
+- Establish Python-to-MySQL connectivity.
+- Load cleaned and validated datasets.
+- Prevent duplicate records during repeated executions.
+- Store rejected records for investigation.
+- Maintain ETL execution logs.
+- Verify database loading and pipeline rerun behavior.
+
+### 3. Database Architecture
+
+The following tables were created:
+
+| Table | Purpose |
+|---|---|
+| customers | Stores cleaned customer information |
+| products | Stores cleaned product information |
+| stores | Stores cleaned store information |
+| sales | Stores validated sales transactions |
+| rejected_records | Stores rejected transactions and rejection reasons |
+| etl_run_log | Tracks pipeline execution and record counts |
+
+Primary keys and foreign keys were implemented to maintain data integrity and relationships between tables.
+
+### 4. Technologies Used
+
+- Python
+- Pandas
+- MySQL Server
+- MySQL Workbench
+- MySQL Connector for Python
+- Python-dotenv
+- Visual Studio Code
+- Git and GitHub
+
+### 5. Files Developed
+
+| File | Description |
+|---|---|
+| `python/db_connection.py` | Establishes MySQL database connectivity |
+| `python/load.py` | Loads datasets into MySQL and maintains execution logs |
+| `sql/database_schema.sql` | Creates the database and required tables |
+| `sql/verification_queries.sql` | Contains database verification queries |
+| `requirements.txt` | Contains required Python dependencies |
+
+### 6. Data Loading Process
+
+The data loading process performs the following operations:
+
+1. Establishes a connection to MySQL.
+2. Generates a unique ETL run ID.
+3. Reads cleaned customer, product and store datasets.
+4. Loads master data into MySQL.
+5. Loads validated sales transactions.
+6. Stores rejected transactions with rejection reasons.
+7. Prevents duplicate sales records using upsert operations.
+8. Records execution statistics in the ETL run log.
+9. Commits successful transactions or rolls back failed transactions.
+
+### 7. Execution Results
+
+| Metric | First Execution | Second Execution |
+|---|---:|---:|
+| Source records | 50 | 50 |
+| Valid records | 35 | 35 |
+| Rejected records | 15 | 15 |
+| Sales records inserted | 35 | 0 |
+| Sales records updated | 0 | 35 |
+| Execution status | SUCCESS | SUCCESS |
+
+### 8. Duplicate Prevention
+
+Duplicate prevention was implemented using primary keys and MySQL upsert operations.
+
+When the pipeline is executed again, existing sales records are updated instead of creating duplicate entries.
+
+A SQL verification query was executed to check duplicate order IDs.
+
+**Result:** No duplicate sales records were found.
+
+### 9. ETL Run Logging
+
+The `etl_run_log` table maintains:
+
+- Unique run ID
+- Execution start and end time
+- Source record count
+- Valid record count
+- Rejected record count
+- Inserted record count
+- Updated record count
+- Execution status
+- Error information
+
+### 10. Challenges Faced and Solutions
+
+| Challenge | Solution |
+|---|---|
+| Establishing Python-to-MySQL connectivity | Used MySQL Connector and environment variables |
+| Preventing duplicate sales records | Implemented primary keys and upsert operations |
+| Maintaining relationships between tables | Applied primary and foreign key constraints |
+| Tracking multiple pipeline executions | Created ETL run logging with unique run IDs |
+| Handling loading failures | Implemented transaction commit and rollback |
+
+### 11. How to Execute
+
+**Install dependencies:**
+
+```bash
+pip install -r requirements.txt
+```
+
+**Configure database credentials:**
+
+Create a `.env` file locally with your MySQL connection details. Do not upload this file to GitHub.
+
+**Create the database and tables:**
+
+Execute `sql/database_schema.sql` in MySQL Workbench.
+
+**Test database connectivity:**
+
+```bash
+python python/db_connection.py
+```
+
+**Execute data loading:**
+
+```bash
+python python/load.py
+```
+
+**Verify results:**
+
+Execute the queries in `sql/verification_queries.sql`.
+
+### 12. Key Learnings
+
+- Python-to-MySQL integration.
+- Relational database design.
+- Primary and foreign key implementation.
+- Duplicate prevention and idempotent loading.
+- ETL execution logging.
+- Transaction management.
+- Database verification and troubleshooting.
+
+### 13. Handover to Member 4
+
+The cleaned datasets have been successfully loaded into the MySQL database.
+
+Member 4 can proceed with:
+
+- SQL-based business analysis.
+- Data quality verification.
+- ETL execution monitoring.
+- Sales reporting and KPI calculations.
+- Dashboard development and final reporting.
