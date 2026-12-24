@@ -1,0 +1,7 @@
+run_id,start_time,end_time,duration,status,source_count,valid_count,rejected_count,loaded_count,error_details
+fae6202a-731d-4937-aae3-62c7791e79be,2026-12-24 05:58:57,2026-12-24 05:58:58,1.0,success,50,35,15,35,
+93bc2a78-8e31-4d83-b966-ff3483f93f82,2026-12-24 05:55:45,2026-12-24 05:55:45,0.0,success,50,35,15,35,
+66c27107-6806-4b90-adbc-ab78cbb05808,2026-12-24 05:55:43,2026-12-24 05:55:44,1.0,success,50,35,15,35,
+36d81463-ddaa-49f7-9564-eb40b7db38b4,2026-12-24 05:55:23,2026-12-24 05:55:23,0.0,failed,50,35,15,0,ProgrammingError: 1054 (42S22): Unknown column 'nan' in 'field list'
+348eb05d-42ef-4f44-acbe-d0822ec16fce,2026-12-24 05:55:21,2026-12-24 05:55:22,1.0,failed,50,35,15,0,ProgrammingError: 1054 (42S22): Unknown column 'nan' in 'field list'
+aed8ee2b-44ad-47b4-b825-c54d4c8d98ee,2026-12-24 05:50:54,2026-12-24 05:50:54,0.2506,failed,50,35,15,0,DatabaseError: 2017 (HY000): Can't open named pipe to host: .  pipe: MySQL (2)

@@ -1,0 +1,15 @@
+run_id,check_name,category,source_value,target_value,discrepancy,status,explanation,checked_at_utc
+fae6202a-731d-4937-aae3-62c7791e79be,source_vs_valid_plus_rejected,row_count,50,50,0,PASS,Balanced: source (50) = valid (35) + rejected (15).,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,valid_vs_rejected_overlap,record_integrity,35,14,2,WARN,"2 order ID(s) kept once in valid and duplicate occurrence(s) logged in rejected: ORD1005, ORD1012.",2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,valid_vs_loaded_count,row_count,35,35,0,PASS,All 35 valid record(s) are loaded into warehouse sales.,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,missing_records_in_warehouse,completeness,35,35,0,PASS,Zero valid order IDs missing from MySQL sales table.,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,extra_records_in_warehouse,completeness,35,35,0,PASS,No unexpected extra order IDs found in warehouse scope.,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,duplicate_order_ids_source,duplicates,50,2,2,WARN,"2 duplicate source row(s) found for order_id(s): ORD1005, ORD1012.",2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,duplicate_order_ids_valid,duplicates,35,0,0,PASS,No duplicate order_id values in valid dataset.,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,duplicate_order_ids_warehouse,duplicates,35,0,0,PASS,No duplicate order_id values in MySQL sales warehouse table.,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,customer_reference_check,referential_integrity,35,35,0,PASS,All 35 warehouse row(s) have valid customer references.,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,product_reference_check,referential_integrity,35,35,0,PASS,All 35 warehouse row(s) have valid product references.,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,product_active_flag_check,referential_integrity,35,35,0,PASS,All warehouse sales reference active products (active_flag='Y').,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,store_reference_check,referential_integrity,35,35,0,PASS,All 35 warehouse row(s) have valid store references.,2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,net_sales_total_comparison,financial,62681.00,62681.00,0.00,PASS,"net_sales reconciled: valid=62681.00, warehouse=62681.00.",2026-12-24T05:58:57.559128+00:00
+fae6202a-731d-4937-aae3-62c7791e79be,net_sales_row_level_match,financial,35,35,0,PASS,All matched order IDs have identical net_sales between source and warehouse.,2026-12-24T05:58:57.559128+00:00
