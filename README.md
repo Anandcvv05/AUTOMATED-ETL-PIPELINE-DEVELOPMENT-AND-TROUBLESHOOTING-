@@ -10,7 +10,7 @@ Automated ETL pipeline development and troubleshooting project for **NovaMart**.
 |---|---|---|---|
 | Member 1 | Jabi | Data Extraction & Source Profiling | Completed |
 | Member 2 | Tanya | Data Validation & Transformation | Completed |
-| Member 3 | Anand | MySQL Database & ETL Loading | Pending (handover ready) |
+| Member 3 | Anand | MySQL Database & ETL Loading | Completed |
 | Member 4 | Lokeshwar | Monitoring, Reconciliation & Reporting | Pending |
 
 ---
