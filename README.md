@@ -37,8 +37,8 @@ flowchart LR
 | Architecture / Workflow Diagram | [docs/architecture_workflow.png](docs/architecture_workflow.png) |
 | Day 04 Daily Project Report | [docs/DAY04_PROJECT_REPORT.md](docs/DAY04_PROJECT_REPORT.md) |
 | Member 4 Individual Contribution Report | [docs/INDIVIDUAL_CONTRIBUTION_MEMBER4.md](docs/INDIVIDUAL_CONTRIBUTION_MEMBER4.md) |
-| Execution Screenshots (Member 4) | [docs/screenshots/](docs/screenshots/) |
-| Verification Screenshots (Member 3) | `database_and_tables.png`, `mysql_connection.png`, `successful_data_load.png`, `duplicate_prevention.png`, `etl_run_log_and_rerun.png` |
+| Execution Screenshots (Member 4) | [docs/screenshots/](docs/screenshots/) (`01_live_pipeline_execution.png`–`05_mysql_reporting_queries_part2.png`) |
+| Verification Screenshots (Member 3) | [docs/screenshots/](docs/screenshots/) (`database_and_tables.png`, `mysql_connection.png`, `successful_data_load.png`, `duplicate_prevention.png`, `etl_run_log_and_rerun.png`) |
 | Member 4 CSV Reports | `reports/reconciliation_report.csv`, `reports/quality_scorecard.csv`, `reports/pipeline_run_summary.csv`, `reports/post_load_validation.csv` |
 | MySQL 8.0 Reporting Queries (10 queries) | [sql/reporting_queries.sql](sql/reporting_queries.sql) |
 | Member 4 Automated Tests (12/12 PASS) | [tests/test_member4.py](tests/test_member4.py) |
